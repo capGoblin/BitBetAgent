@@ -1,0 +1,19 @@
+{
+  "name": "goat-agent-demo",
+  "version": "1.0.0",
+  "description": "Pay-per-use AI agent with ERC-8004 identity + x402 payments on GOAT Network",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "register-agent": "node src/register-agent.js",
+    "test-payment": "node src/test-client.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "ethers": "^6.16.0",
+    "express": "^4.18.2",
+    "goatx402-sdk-server": "^0.1.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}
